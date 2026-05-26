@@ -1,0 +1,1 @@
+# Sistem-inteligent-pentru-diagnoza-auto-pe-baza-simptomelo
